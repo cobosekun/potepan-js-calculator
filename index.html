@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>電卓</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <section class="panel calculator-panel" aria-labelledby="calculator-title">
+      <div class="section-header">
+        <p class="eyebrow">Calculator</p>
+        <h1 id="calculator-title">電卓</h1>
+      </div>
+
+      <div class="calculator">
+        <output class="calc-display" id="calcDisplay">0</output>
+
+        <div class="calc-grid" aria-label="電卓キー">
+          <button type="button" class="calc-key utility" data-action="clear">AC</button>
+          <button type="button" class="calc-key utility" data-action="delete">DEL</button>
+          <button type="button" class="calc-key utility" data-action="percent">%</button>
+          <button type="button" class="calc-key operator" data-value="/">÷</button>
+
+          <button type="button" class="calc-key" data-value="7">7</button>
+          <button type="button" class="calc-key" data-value="8">8</button>
+          <button type="button" class="calc-key" data-value="9">9</button>
+          <button type="button" class="calc-key operator" data-value="*">×</button>
+
+          <button type="button" class="calc-key" data-value="4">4</button>
+          <button type="button" class="calc-key" data-value="5">5</button>
+          <button type="button" class="calc-key" data-value="6">6</button>
+          <button type="button" class="calc-key operator" data-value="-">−</button>
+
+          <button type="button" class="calc-key" data-value="1">1</button>
+          <button type="button" class="calc-key" data-value="2">2</button>
+          <button type="button" class="calc-key" data-value="3">3</button>
+          <button type="button" class="calc-key operator" data-value="+">+</button>
+
+          <button type="button" class="calc-key wide" data-value="0">0</button>
+          <button type="button" class="calc-key" data-value=".">.</button>
+          <button type="button" class="calc-key equals" data-action="equals">=</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

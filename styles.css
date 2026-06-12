@@ -1,0 +1,134 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #162021;
+  background:
+    linear-gradient(135deg, rgba(42, 157, 143, 0.16), transparent 38%),
+    linear-gradient(315deg, rgba(233, 196, 106, 0.22), transparent 40%),
+    #f6f7f3;
+}
+
+button {
+  border: 0;
+  font: inherit;
+  cursor: pointer;
+}
+
+.app {
+  width: min(520px, calc(100% - 32px));
+  min-height: 100vh;
+  margin: 0 auto;
+  display: grid;
+  align-items: center;
+  padding: 32px 0;
+}
+
+.panel {
+  padding: 28px;
+  border: 1px solid rgba(22, 32, 33, 0.12);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.86);
+  box-shadow: 0 20px 60px rgba(22, 32, 33, 0.08);
+}
+
+.section-header {
+  margin-bottom: 28px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #264653;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.65rem, 4vw, 2.45rem);
+  line-height: 1.1;
+}
+
+.calculator {
+  display: grid;
+  gap: 16px;
+}
+
+.calc-display {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: 96px;
+  width: 100%;
+  padding: 18px;
+  overflow: hidden;
+  border-radius: 8px;
+  color: #fff;
+  background: #162021;
+  font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  font-size: clamp(2rem, 7vw, 3.25rem);
+  font-weight: 800;
+  text-align: right;
+}
+
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.calc-key {
+  min-height: 54px;
+  aspect-ratio: 1 / 1;
+  border-radius: 8px;
+  color: #182426;
+  background: #eef1ed;
+  font-size: 1.25rem;
+  font-weight: 800;
+  transition: transform 160ms ease, background-color 160ms ease, color 160ms ease;
+}
+
+.calc-key:hover {
+  transform: translateY(-1px);
+  background: #dfe6df;
+}
+
+.calc-key:active {
+  transform: translateY(1px);
+}
+
+.calc-key.operator {
+  color: #fff;
+  background: #264653;
+}
+
+.calc-key.utility {
+  background: #e9c46a;
+}
+
+.calc-key.equals {
+  color: #fff;
+  background: #2a9d8f;
+}
+
+.calc-key.wide {
+  grid-column: span 2;
+  aspect-ratio: auto;
+}
+
+@media (max-width: 460px) {
+  .app {
+    width: min(100% - 20px, 520px);
+    padding: 10px 0;
+  }
+
+  .panel {
+    padding: 16px;
+  }
+}
